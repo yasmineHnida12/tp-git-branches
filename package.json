@@ -1,0 +1,21 @@
+{
+  "name": "tp-git-branches",
+  "version": "1.0.0",
+  "description": "Ain't shady ________\r Like the prodigal son\r Pick a petal, eenie meenie minie mo, and flower\r You're the chosen one\r Well, your left hand's free\r And your right's in grip\r With another left hand\r Watch his right hand slip\r Towards his gun\r Oh, no\r I tackle, we tussle, and, oh\r My days, we're rolling\r My right hand's gripped on his Colt single-action army\r Oh, no\r Well, your left hand's free\r And your right's in grip\r With another left hand\r Watch his right hand slip\r Towards his gun\r Oh, no\r N-E-O, O-M-G\r Gee whiz, girl, you're the one for me\r Though your man's bigger than I am\r Oh, my days, he disagrees\r Oh, no (Speak easy)\r Well, my left hand's free\r Well, my left hand's free\r Well, my left hand's free\r Oh, no\r Ain't shady  ___\r Like the prodigal son\r Pick a petal, eenie, meenie, minie, mo\r And flower you're the chosen one\r Well, your left hand's free\r Well, my left hand's free\r Well, my left hand's free\r Well, my left hand's free\r Well, my left hand's free\r Oh, no",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yasmineHnida12/tp-git-branches.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yasmineHnida12/tp-git-branches/issues"
+  },
+  "homepage": "https://github.com/yasmineHnida12/tp-git-branches#readme"
+}
